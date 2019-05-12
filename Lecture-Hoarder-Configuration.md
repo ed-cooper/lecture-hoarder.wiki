@@ -17,6 +17,6 @@ In the settings file, these values can be configured:
 | `base_dir` | `"~/Documents/Lectures"` | The base directory to save lectures to |
 | `concurrent_downloads` | `4` | How many podcasts to download at the same time (Increases speed) |
 | `progress_bar_size` | `30` | The display length of progress bars |
-| `exclude` | `""` | A case-sentive regex expression, any course names matching this will be ignored |
+| `exclude` | `""` | A case-sensitive regex expression, any course names matching this will be ignored |
 | `login_service_url` | `"..."` | The URL of the login service |
 | `video_service_base_url` | `"..."` | The base URL of the video service |
