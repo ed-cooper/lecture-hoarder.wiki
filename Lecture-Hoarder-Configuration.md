@@ -9,7 +9,7 @@ python run.py settings-new.yaml # Load settings from "settings-new.yaml"
 
 In the settings file, these values can be configured:
 
-| Setting | Default | Meaning |
+| Setting | Default | Meaning &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
 | ------- | ------- | ------- |
 | `auto_login` | `No` | If `Yes`, use the username and password from settings, otherwise ask the user at runtime |
 | `username` | `""` | The username to use for auto login |
