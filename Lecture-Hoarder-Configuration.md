@@ -1,8 +1,13 @@
 # Lecture Hoarder Configuration
 
-Settings are exposed in the `settings.yaml` file.
+By default, Lecture Hoarder loads settings from the `settings.yaml` file.
 
-The values are as follows:
+However, the file location can be changed by supplying an additional command line argument:
+```bash
+python run.py settings-new.yaml # Load settings from "settings-new.yaml"
+```
+
+In the settings file, these values can be configured:
 
 | Setting | Default | Meaning |
 | ------- | ------- | ------- |
