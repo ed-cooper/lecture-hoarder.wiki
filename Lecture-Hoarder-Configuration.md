@@ -14,8 +14,8 @@ In the settings file, these values can be configured:
 | `auto_login` | `No` | If `Yes`, use the username and password from settings, otherwise ask the user at runtime |
 | `username` | `""` | The username to use for auto login |
 | `password` | `""` | The password to use for auto login |
-| `base_dir` | `"~/Documents/Lectures"` | The base directory to save lectures to |
-| `concurrent_downloads` | `4` | How many podcasts to download at the same time (Increases speed) |
+| `base_dir` | `"~/Documents/Lectures"` | The base directory to save lectures to (remember to escape backslash characters on Windows) |
+| `concurrent_downloads` | `4` | How many podcasts to download at the same time (increases speed) |
 | `progress_bar_size` | `30` | The display length of progress bars |
 | `exclude` | `""` | A case-sensitive regex expression, any course names matching this will be ignored |
 | `login_service_url` | `"..."` | The URL of the login service |
